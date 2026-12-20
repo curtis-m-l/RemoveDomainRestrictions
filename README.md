@@ -1,0 +1,3 @@
+Standalone mod for the Dawnsbury Days CRPG.
+
+This mod adds a custom deity (Sylah'menik) to the game which grants divine characters access to all base game domains, plus those included in the 'Here there be Dragons' and 'Deities Expanded' mods, if those are also installed. It also allows any character alignment, and grants an increase to a skill of the player's choice. This is intended to allow players to build any character they would like without being constrained by their choice of deity.

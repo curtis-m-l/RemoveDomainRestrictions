@@ -61,10 +61,10 @@ namespace RemoveDomainRestrictions
       if (ModManager.TryParse("PS_Indulgence", out FeatName IndulgenceDomain)) { availableDomains.Add(IndulgenceDomain); }
       if (ModManager.TryParse("Protection", out FeatName ProtectionDomain)) { availableDomains.Add(ProtectionDomain); }
 
-      Feat ASE_SsilameshnikDeity = new DeitySelectionFeat(
-          ModManager.RegisterFeatName("Deity: Ssila’meshnik"),
-          "Ssila’meshnik is the protean lord of fate, freedom, and paradox. Also known as the Lord of Paradox or the Colorless Lord, they seldom meddle in the lives of their worshippers, requiring only that they challenge themselves to live varied and interesting lives.\n\n" +
-          "Adherents to Ssila’meshnik on Our Point of Light enjoy extensive freedom in their methods of worship, and enjoy exchanging views and traditions with fellow devotees they encounter throughout their lives. Owing to a lack of centralized authority and a strong encouragement towards seeking new experiences, worship of Ssila’meshnik is relatively uncommon, and their adherents can be found all over the world.",
+      Feat ASE_SylahmenikDeity = new DeitySelectionFeat(
+          ModManager.RegisterFeatName("Deity: Sylah’menik"),
+          "Sylah’menik is the lord of fate, freedom, and paradox. Also known as the Lord of Paradox or the Colorless Lord, they seldom meddle in the lives of their worshippers, requiring only that they challenge themselves to live varied and interesting lives.\n\n" +
+          "Adherents to Sylah’menik on Our Point of Light enjoy extensive freedom in their methods of worship, and enjoy exchanging views and traditions with fellow devotees they encounter throughout their lives. Owing to a lack of centralized authority and a strong encouragement towards seeking new experiences, worship of Sylah’menik is relatively uncommon, and their adherents can be found all over the world.",
           "{b}• Edicts:{/b} Embrace change, pursue freedom, present opposing perspectives, seek out new skills and experiences.\n" +
           "{b}• Anathema:{/b} Adhere to a single fate, honor an oath you are not expected to break, sow compromise among opposing groups",
           NineCornerAlignmentExtensions.All(),
@@ -73,8 +73,8 @@ namespace RemoveDomainRestrictions
           ItemName.ElvenBranchedSpear,
           [SpellId.FleetStep, SpellId.MirrorImage, SpellId.DeflectCriticalHit, SpellId.SynapticPulse],
           Skill.Religion);
-      AllFeats.GetFeatByFeatName(FeatName.Cleric).Subfeats?.Add(ASE_SsilameshnikDeity);
-      ModManager.AddFeat(ASE_SsilameshnikDeity);
+      AllFeats.GetFeatByFeatName(FeatName.Cleric).Subfeats?.Add(ASE_SylahmenikDeity);
+      ModManager.AddFeat(ASE_SylahmenikDeity);
     }
   }
 }
